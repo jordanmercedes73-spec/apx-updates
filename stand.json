@@ -23,6 +23,18 @@
     "„Rahmen ziehen“ unter „Bereich“",
     "Zeit bis Rot und Zeitpunkt der Meldung einstellbar"
    ]
+  },
+  "de.apx.navi": {
+   "code": 20,
+   "name": "2.0",
+   "datei": "gespann-navi/APX-Gespann-Navi-2.0.apk",
+   "sha": "f805c9366e3b5e402ff71f0e7f3953a1bbf2248047d2375e6afa92e6885a6dfd",
+   "groesse": 1103982,
+   "neu": [
+    "3D-Fahrt bei Tag und Nacht, Globus als Start",
+    "Doppelte Prüfung auf Höhe, Breite, Länge und Gewicht",
+    "Windwarnung für jeden Abschnitt"
+   ]
   }
  }
 }
