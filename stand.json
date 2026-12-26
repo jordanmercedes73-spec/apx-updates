@@ -1,0 +1,27 @@
+{
+ "apps": {
+  "de.apx.wohnwagen": {
+   "code": 20,
+   "name": "1.8",
+   "datei": "wohnwagenwaechter/APX-Wohnwagenwaechter-1.8.apk",
+   "sha": "b6e5a2a1d6f80b39a87987b949c3a1bbc689f99e3562a3571c5cd3fad47c6a3a",
+   "groesse": 164845,
+   "neu": [
+    "Updates kommen von selbst, mit „Aktualisieren“ einspielen",
+    "„Update aus Datei“ ohne Entpacken"
+   ]
+  },
+  "de.apx.fern": {
+   "code": 5,
+   "name": "1.3",
+   "datei": "wohnwagen-fernbedienung/APX-Wohnwagen-Fernbedienung-1.3.apk",
+   "sha": "db956faf24e75f752badd7a633aad850794a37a5359a1824a850adadc5d7352b",
+   "groesse": 168862,
+   "neu": [
+    "Updates kommen von selbst",
+    "Update am Note von hier aus starten",
+    "„Update aus Datei“ versorgt das Note mit"
+   ]
+  }
+ }
+}
