@@ -1,26 +1,27 @@
 {
  "apps": {
   "de.apx.wohnwagen": {
-   "code": 20,
-   "name": "1.8",
-   "datei": "wohnwagenwaechter/APX-Wohnwagenwaechter-1.8.apk",
-   "sha": "b6e5a2a1d6f80b39a87987b949c3a1bbc689f99e3562a3571c5cd3fad47c6a3a",
-   "groesse": 164845,
+   "code": 21,
+   "name": "1.9",
+   "datei": "wohnwagenwaechter/APX-Wohnwagenwaechter-1.9.apk",
+   "sha": "7365fbb2952a26bde75fc86ff23cda68df1f076c9403268c2593d63c25d38eb1",
+   "groesse": 168941,
    "neu": [
-    "Updates kommen von selbst, mit „Aktualisieren“ einspielen",
-    "„Update aus Datei“ ohne Entpacken"
+    "„Rahmen ziehen“: nur ein Auto oder eine Tür überwachen",
+    "Zeit bis Rot ab 3 Sekunden einstellbar",
+    "Meldung aufs Handy ab Gelb oder erst mit Rot"
    ]
   },
   "de.apx.fern": {
-   "code": 5,
-   "name": "1.3",
-   "datei": "wohnwagen-fernbedienung/APX-Wohnwagen-Fernbedienung-1.3.apk",
-   "sha": "db956faf24e75f752badd7a633aad850794a37a5359a1824a850adadc5d7352b",
-   "groesse": 168862,
+   "code": 6,
+   "name": "1.4",
+   "datei": "wohnwagen-fernbedienung/APX-Wohnwagen-Fernbedienung-1.4.apk",
+   "sha": "19f99a32cdf95ec620fb5e66c06471d877e6a22c49b4462d2413ae43372d57b5",
+   "groesse": 172958,
    "neu": [
-    "Updates kommen von selbst",
-    "Update am Note von hier aus starten",
-    "„Update aus Datei“ versorgt das Note mit"
+    "Ampel im Vollbild mit Sekunden bis Rot",
+    "„Rahmen ziehen“ unter „Bereich“",
+    "Zeit bis Rot und Zeitpunkt der Meldung einstellbar"
    ]
   }
  }
