@@ -25,15 +25,15 @@
    ]
   },
   "de.apx.navi": {
-   "code": 21,
-   "name": "2.1",
-   "datei": "gespann-navi/APX-Gespann-Navi-2.1.apk",
-   "sha": "3370eae2717fa443eec3d286a9394264a9fbe721c0d89fde35acd9524d430746",
-   "groesse": 1116270,
+   "code": 22,
+   "name": "2.2",
+   "datei": "gespann-navi/APX-Gespann-Navi-2.2.apk",
+   "sha": "4efbbfaaf386dc416a28f4193b87f4985af790edca7ef3c865e9f8a7f99fbdc5",
+   "groesse": 1120366,
    "neu": [
-    "Route, Karte und Simulation sind beim Öffnen sofort wieder da",
-    "Bis zu vier Strecken zur Auswahl",
-    "Spritpreise an der Strecke"
+    "Suche neu gebaut: findet Campingplätze nach Name und Land",
+    "„Gründlich suchen“ findet auch ähnliche Namen",
+    "Koordinaten als Ziel eingeben"
    ]
   }
  }
