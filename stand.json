@@ -25,14 +25,15 @@
    ]
   },
   "de.apx.navi": {
-   "code": 23,
-   "name": "2.3",
-   "datei": "gespann-navi/APX-Gespann-Navi-2.3.apk",
-   "sha": "010d9c0e9cecef69ca2a2aee09538a4570ecb9b78ca29617c853af02f6ea73ef",
-   "groesse": 1124462,
+   "code": 24,
+   "name": "2.4",
+   "datei": "gespann-navi/APX-Gespann-Navi-2.4.apk",
+   "sha": "7c961364df1ae20bcbecff8ae00b2bd8b496aa571933d811144c8a7d7f8c735b",
+   "groesse": 1190062,
    "neu": [
-    "Reisen speichern und mit einem Tipp wieder laden",
-    "„Meine Reisen“ auf der Startseite"
+    "Großes Spurbild vor Abfahrten und Kreuzungen",
+    "Tasten als schmaler Balken, mehr Karte zu sehen",
+    "Grafikfehler in 3D behoben"
    ]
   }
  }
