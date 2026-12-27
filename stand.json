@@ -25,15 +25,14 @@
    ]
   },
   "de.apx.navi": {
-   "code": 22,
-   "name": "2.2",
-   "datei": "gespann-navi/APX-Gespann-Navi-2.2.apk",
-   "sha": "4efbbfaaf386dc416a28f4193b87f4985af790edca7ef3c865e9f8a7f99fbdc5",
-   "groesse": 1120366,
+   "code": 23,
+   "name": "2.3",
+   "datei": "gespann-navi/APX-Gespann-Navi-2.3.apk",
+   "sha": "010d9c0e9cecef69ca2a2aee09538a4570ecb9b78ca29617c853af02f6ea73ef",
+   "groesse": 1124462,
    "neu": [
-    "Suche neu gebaut: findet Campingplätze nach Name und Land",
-    "„Gründlich suchen“ findet auch ähnliche Namen",
-    "Koordinaten als Ziel eingeben"
+    "Reisen speichern und mit einem Tipp wieder laden",
+    "„Meine Reisen“ auf der Startseite"
    ]
   }
  }
