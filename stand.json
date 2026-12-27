@@ -25,15 +25,15 @@
    ]
   },
   "de.apx.navi": {
-   "code": 20,
-   "name": "2.0",
-   "datei": "gespann-navi/APX-Gespann-Navi-2.0.apk",
-   "sha": "f805c9366e3b5e402ff71f0e7f3953a1bbf2248047d2375e6afa92e6885a6dfd",
-   "groesse": 1103982,
+   "code": 21,
+   "name": "2.1",
+   "datei": "gespann-navi/APX-Gespann-Navi-2.1.apk",
+   "sha": "3370eae2717fa443eec3d286a9394264a9fbe721c0d89fde35acd9524d430746",
+   "groesse": 1116270,
    "neu": [
-    "3D-Fahrt bei Tag und Nacht, Globus als Start",
-    "Doppelte Prüfung auf Höhe, Breite, Länge und Gewicht",
-    "Windwarnung für jeden Abschnitt"
+    "Route, Karte und Simulation sind beim Öffnen sofort wieder da",
+    "Bis zu vier Strecken zur Auswahl",
+    "Spritpreise an der Strecke"
    ]
   }
  }
