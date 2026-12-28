@@ -25,15 +25,14 @@
    ]
   },
   "de.apx.navi": {
-   "code": 26,
-   "name": "2.6",
-   "datei": "gespann-navi/APX-Gespann-Navi-2.6.apk",
-   "sha": "6c6a23224dcfaea29b6d9ea66815db3bfc79babced33b3e69c5e752160661336",
-   "groesse": 1206507,
+   "code": 27,
+   "name": "2.7",
+   "datei": "gespann-navi/APX-Gespann-Navi-2.7.apk",
+   "sha": "fa73e587605200aa633c3219bb1b7d5ed0dfaf6d202a7489f0eac103c062dc07",
+   "groesse": 1210603,
    "neu": [
-    "Simulation mit 3× und 10×: Kamera bleibt am Fahrzeug",
-    "Straße und Fahrzeug verschwinden nicht mehr in der Landschaft",
-    "Simulation wartet, bis die Landschaft geladen ist"
+    "Straße hängt in der Simulation nicht mehr in der Luft",
+    "Simulation bleibt nicht mehr stehen, auch bei langsamem Internet"
    ]
   }
  }
