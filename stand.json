@@ -25,15 +25,15 @@
    ]
   },
   "de.apx.navi": {
-   "code": 25,
-   "name": "2.5",
-   "datei": "gespann-navi/APX-Gespann-Navi-2.5.apk",
-   "sha": "553f42054ff389f479a855f21da68f53b4808f2a1f3c6bed06a418a3f767e579",
+   "code": 26,
+   "name": "2.6",
+   "datei": "gespann-navi/APX-Gespann-Navi-2.6.apk",
+   "sha": "6c6a23224dcfaea29b6d9ea66815db3bfc79babced33b3e69c5e752160661336",
    "groesse": 1206507,
    "neu": [
-    "Mit oder ohne Wohnwagen: beide Fahrzeiten nebeneinander",
-    "Spurbild ganz oben, Tasten so lange ausgeblendet",
-    "Spurbild gleitet ruhig herein"
+    "Simulation mit 3× und 10×: Kamera bleibt am Fahrzeug",
+    "Straße und Fahrzeug verschwinden nicht mehr in der Landschaft",
+    "Simulation wartet, bis die Landschaft geladen ist"
    ]
   }
  }
