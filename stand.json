@@ -25,15 +25,15 @@
    ]
   },
   "de.apx.navi": {
-   "code": 24,
-   "name": "2.4",
-   "datei": "gespann-navi/APX-Gespann-Navi-2.4.apk",
-   "sha": "7c961364df1ae20bcbecff8ae00b2bd8b496aa571933d811144c8a7d7f8c735b",
-   "groesse": 1190062,
+   "code": 25,
+   "name": "2.5",
+   "datei": "gespann-navi/APX-Gespann-Navi-2.5.apk",
+   "sha": "553f42054ff389f479a855f21da68f53b4808f2a1f3c6bed06a418a3f767e579",
+   "groesse": 1206507,
    "neu": [
-    "Großes Spurbild vor Abfahrten und Kreuzungen",
-    "Tasten als schmaler Balken, mehr Karte zu sehen",
-    "Grafikfehler in 3D behoben"
+    "Mit oder ohne Wohnwagen: beide Fahrzeiten nebeneinander",
+    "Spurbild ganz oben, Tasten so lange ausgeblendet",
+    "Spurbild gleitet ruhig herein"
    ]
   }
  }
