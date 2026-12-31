@@ -1,12 +1,13 @@
 {
- "version": "0.2.3",
- "datei": "update-0.23.squashfs",
- "sha256": "58454182f21882606eee91ba2a0e046c7569bc16fd56bfa50c56b9cda296320f",
- "groesse": 20480,
+ "version": "0.2.4",
+ "datei": "update-0.24.squashfs",
+ "sha256": "5518d035fa842564001fc8fdbf4663efe0575aa188f67bd562915bf68f64df8f",
+ "groesse": 24576,
  "braucht": "0.2",
  "teile": [],
  "neu": [
-  "Internet geht: Webseiten, Updates und Virendaten laden jetzt richtig",
-  "Enthält alles aus 0.2.1 und 0.2.2"
+  "Einstellungen, WLAN, Chrome, Programme und Dateien bleiben nach dem Ausschalten erhalten (einmal einrichten)",
+  "Neues Fenster „Einstellungen behalten“ im Startmenü",
+  "Enthält alles aus 0.2.1 bis 0.2.3"
  ]
 }
