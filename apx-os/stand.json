@@ -1,0 +1,15 @@
+{
+ "version": "0.2.2",
+ "datei": "update-0.22.squashfs",
+ "sha256": "9c11af58cbfcab9a8c7227140c8eec5807dac8d670c830a517fa8cd009a1be66",
+ "groesse": 20480,
+ "braucht": "0.2",
+ "teile": [],
+ "neu": [
+  "Updates direkt aus dem Internet: „Updates“ im Startmenü",
+  "Neue WLAN-Auswahl, auch mit Anmeldeseite",
+  "Google Chrome startet",
+  "Ausschalten, Neu starten und Energie sparen",
+  "Uhrzeit stimmt"
+ ]
+}
