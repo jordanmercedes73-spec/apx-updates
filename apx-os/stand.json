@@ -1,11 +1,12 @@
 {
- "version": "0.5.0",
- "datei": "update-0.50.squashfs",
- "sha256": "4037c29818e7e0d2e8bfc1037c86082b2c322212e744cb95cfdcdcc2f3402195",
- "groesse": 55975936,
+ "version": "0.5.1",
+ "datei": "update-0.51.squashfs",
+ "sha256": "4662b0b4412f239ffc4949d92a7e0ca4941c24d4669a40bb37296e346824347e",
+ "groesse": 56590336,
  "braucht": "0.2",
  "teile": [],
  "neu": [
+  "Neues APX-Logo: Startknopf, Hochfahren, Ladebild, Einstellungen",
   "34 Hintergrundbilder in 4K: Natur, Weltraum, Gegenstände",
   "Zehn lebendige Hintergründe, dazu eigene Videos",
   "Symbole selbst gestalten: Form, Farbe, Zeichen oder eigenes Bild",
