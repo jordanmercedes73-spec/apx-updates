@@ -1,17 +1,17 @@
 {
- "version": "0.4.1",
- "datei": "update-0.41.squashfs",
- "sha256": "64208fcd9475b27d4feb58973a19a04576bb58be4b0878981613504074aff85f",
- "groesse": 4702208,
+ "version": "0.5.0",
+ "datei": "update-0.50.squashfs",
+ "sha256": "4037c29818e7e0d2e8bfc1037c86082b2c322212e744cb95cfdcdcc2f3402195",
+ "groesse": 55975936,
  "braucht": "0.2",
  "teile": [],
  "neu": [
-  "Schneller Desktop: Chrome, Updates und Virenschutz starten erst danach",
-  "Einstellungen behalten: echte Restzeit, Abbrechen möglich, bleibt nicht mehr hängen",
-  "Updates laden zuverlässig und kommen der Sicherung nicht mehr in die Quere",
-  "Neues Bildschirmfoto: Taste Druck, Bereich aufziehen, fertig",
-  "APX-Formschmiede läuft in einem eigenen Fenster",
-  "Startet ein Windows-Programm nicht, steht jetzt da, woran es liegt",
-  "Neuer Selbsttest im Startmenü"
+  "34 Hintergrundbilder in 4K: Natur, Weltraum, Gegenstände",
+  "Zehn lebendige Hintergründe, dazu eigene Videos",
+  "Symbole selbst gestalten: Form, Farbe, Zeichen oder eigenes Bild",
+  "Taskleiste: Glas, ganz durchsichtig oder eigene Farbe",
+  "Neue Einstellungen: Drucker, Benachrichtigungen, Tastenkürzel, Standardprogramme, Benutzer",
+  "Windows-Programme sehen moderner aus",
+  "Der Stick startet auch auf Rechnern mit Secure Boot"
  ]
 }

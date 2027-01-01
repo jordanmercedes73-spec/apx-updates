@@ -1,0 +1,39 @@
+APX-OS: Quellen der Hintergrundbilder
+
+Bergsee: Peter Thomas, Unsplash
+Felsenschlucht: Ashim D’Silva, Unsplash (hochgerechnet auf 4K)
+Dolomiten: Benjamin Voros, Unsplash
+Farnwald: Unsplash
+Türkises Meer: Nattu Adnan, Unsplash
+Yosemite-Tal: Aniket Deole, Unsplash
+Berg in der Nacht: Pexels
+Steg am Abend: Unsplash (CC0)
+Dahlie: TJ Holowaychuk, Unsplash
+Felsentor am Meer: Ryan Gorley, Brendon Porter, CC BY-SA 4.0
+Felsentor mit Nordlicht: Ryan Gorley, Brendon Porter, CC BY-SA 4.0
+Grand Canyon: Unsplash
+Dünen unter Sternen: Unsplash
+Monument Valley: Unsplash
+Spiegelsee: Sean Afnan, Unsplash
+Fuji im Abendlicht: amaral, Ubuntu-Wettbewerb, CC BY-SA 4.0
+Nordlicht: mizuno, Ubuntu-Wettbewerb, CC BY-SA 4.0
+Qualle: Unsplash (hochgerechnet auf 4K)
+Astronaut über der Erde: Anzug: Smithsonian CC0, Erde: NASA
+Whirlpool-Galaxie: NASA/ESA Hubble, CC BY 4.0 (hochgerechnet auf 4K)
+Galaxie NGC 1672: NASA/ESA Hubble, CC BY 4.0 (hochgerechnet auf 4K)
+Säulen der Schöpfung: NASA/ESA Hubble, CC BY 4.0 (hochgerechnet auf 4K)
+Orionnebel: NASA/ESA Hubble, CC BY 4.0 (hochgerechnet auf 4K)
+Blasennebel: NASA
+Sternenwiege: NASA
+Erde bei Nacht: NASA
+Mondoberfläche: NASA (hochgerechnet auf 4K)
+Mondfinsternis: Unsplash
+Raumkapsel: SpaceX, Unsplash (hochgerechnet auf 4K)
+Farbige Glühbirne: Daniel Micallef, Ubuntu-Wettbewerb, CC BY-SA 4.0
+Papierlaterne: Mr. Lee, Unsplash
+Türkise Kacheln: Samuel Zeller, Unsplash
+Metallfassade: Unsplash
+Lichttore: Tony Webster, Unsplash
+
+Lebendige Hintergründe: aus denselben Bildern; Astronaut: Raumanzug Smithsonian (CC0), Erde NASA.
+Symbolzeichen: Lucide (ISC-Lizenz). Startlader: shim und GRUB aus Ubuntu 24.04.
