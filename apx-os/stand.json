@@ -1,15 +1,17 @@
 {
- "version": "0.4.0",
- "datei": "update-0.40.squashfs",
- "sha256": "ca5f521dac4ab5c92fa787e8f895015f4ee537fdb1ddbe0fc6a0ba069d4e6f90",
- "groesse": 4497408,
+ "version": "0.4.1",
+ "datei": "update-0.41.squashfs",
+ "sha256": "64208fcd9475b27d4feb58973a19a04576bb58be4b0878981613504074aff85f",
+ "groesse": 4702208,
  "braucht": "0.2",
  "teile": [],
  "neu": [
-  "Neue APX-Einstellungen: Anzeige, Ton, Bluetooth, Akku, Maus und mehr in einem Fenster",
-  "Rechts in der Leiste alles neu: USB-Sticks, Ton, Kalender, Meldungen",
-  "Dateien, Editor und alle anderen Programme im Glas-Stil",
-  "3D-Symbole für Ordner, USB-Sticks und Laufwerke",
-  "Enthält alles aus 0.2.1 bis 0.3.0"
+  "Schneller Desktop: Chrome, Updates und Virenschutz starten erst danach",
+  "Einstellungen behalten: echte Restzeit, Abbrechen möglich, bleibt nicht mehr hängen",
+  "Updates laden zuverlässig und kommen der Sicherung nicht mehr in die Quere",
+  "Neues Bildschirmfoto: Taste Druck, Bereich aufziehen, fertig",
+  "APX-Formschmiede läuft in einem eigenen Fenster",
+  "Startet ein Windows-Programm nicht, steht jetzt da, woran es liegt",
+  "Neuer Selbsttest im Startmenü"
  ]
 }
