@@ -1,13 +1,15 @@
 {
- "version": "0.2.4",
- "datei": "update-0.24.squashfs",
- "sha256": "5518d035fa842564001fc8fdbf4663efe0575aa188f67bd562915bf68f64df8f",
- "groesse": 24576,
+ "version": "0.3.0",
+ "datei": "update-0.30.squashfs",
+ "sha256": "fe49ec190767c28109db03e78f867209a593ee5b91a547f86d1ab85cde8e4acb",
+ "groesse": 3022848,
  "braucht": "0.2",
  "teile": [],
  "neu": [
-  "Einstellungen, WLAN, Chrome, Programme und Dateien bleiben nach dem Ausschalten erhalten (einmal einrichten)",
-  "Neues Fenster „Einstellungen behalten“ im Startmenü",
-  "Enthält alles aus 0.2.1 bis 0.2.3"
+  "Neues Aussehen „Glas“: schwebende Leiste, 3D-Symbole, Glasfenster, neuer Hintergrund",
+  "Neues WLAN-Fenster: Netz anklicken, Passwort direkt eingeben",
+  "Startmenü und Schnelleinstellungen neu gestaltet",
+  "APX-Anpassen: 7 Vorlagen, auch hell („Frisch“) und wie vorher („Klassisch“)",
+  "Enthält alles aus 0.2.1 bis 0.2.4"
  ]
 }
