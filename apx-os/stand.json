@@ -1,15 +1,15 @@
 {
- "version": "0.3.0",
- "datei": "update-0.30.squashfs",
- "sha256": "fe49ec190767c28109db03e78f867209a593ee5b91a547f86d1ab85cde8e4acb",
- "groesse": 3022848,
+ "version": "0.4.0",
+ "datei": "update-0.40.squashfs",
+ "sha256": "ca5f521dac4ab5c92fa787e8f895015f4ee537fdb1ddbe0fc6a0ba069d4e6f90",
+ "groesse": 4497408,
  "braucht": "0.2",
  "teile": [],
  "neu": [
-  "Neues Aussehen „Glas“: schwebende Leiste, 3D-Symbole, Glasfenster, neuer Hintergrund",
-  "Neues WLAN-Fenster: Netz anklicken, Passwort direkt eingeben",
-  "Startmenü und Schnelleinstellungen neu gestaltet",
-  "APX-Anpassen: 7 Vorlagen, auch hell („Frisch“) und wie vorher („Klassisch“)",
-  "Enthält alles aus 0.2.1 bis 0.2.4"
+  "Neue APX-Einstellungen: Anzeige, Ton, Bluetooth, Akku, Maus und mehr in einem Fenster",
+  "Rechts in der Leiste alles neu: USB-Sticks, Ton, Kalender, Meldungen",
+  "Dateien, Editor und alle anderen Programme im Glas-Stil",
+  "3D-Symbole für Ordner, USB-Sticks und Laufwerke",
+  "Enthält alles aus 0.2.1 bis 0.3.0"
  ]
 }
