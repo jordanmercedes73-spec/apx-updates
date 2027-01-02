@@ -25,14 +25,14 @@
    ]
   },
   "de.apx.navi": {
-   "code": 27,
-   "name": "2.7",
-   "datei": "gespann-navi/APX-Gespann-Navi-2.7.apk",
-   "sha": "fa73e587605200aa633c3219bb1b7d5ed0dfaf6d202a7489f0eac103c062dc07",
-   "groesse": 1210603,
+   "code": 28,
+   "name": "2.8",
+   "datei": "gespann-navi/APX-Gespann-Navi-2.8.apk",
+   "sha": "bdfabcfec1a70583d25358659372123ffa68c29bf362a71f862da8889ff15f33",
+   "groesse": 1218795,
    "neu": [
-    "Straße hängt in der Simulation nicht mehr in der Luft",
-    "Simulation bleibt nicht mehr stehen, auch bei langsamem Internet"
+    "Kamera-Ansicht: Die Route liegt als blaue Bahn auf der echten Straße",
+    "Einmal ausrichten, getrennt für hochkant und quer"
    ]
   }
  }
